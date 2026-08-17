@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Habilitar el procesamiento de anotaciones -->
+    <context:annotation-config/>
+
+    <bean id="claseModeloBean" class="com.ebac.modulo61.componentes.ClaseModelo" />
+    <bean id="claseServicioBeanPorSetter" class="com.ebac.modulo61.componentes.ClaseServicioPorSetter">
+        <property name="claseModelo" ref="claseModeloBean"/>
+    </bean>
+    <bean id="claseServicioBeanPorConstructor" class="com.ebac.modulo61.componentes.ClaseServicioPorConstructor">
+        <constructor-arg ref="claseModeloBean"/>
+    </bean>
+    <bean id="claseServicioBeanPorAnotacion" class="com.ebac.modulo61.componentes.ClaseServicioPorAnotacion"/>
+</beans>
