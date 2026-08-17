@@ -8,4 +8,8 @@ public class ClaseServicioPorSetter {
         String elementoPorId = claseModelo.getElementoPorId(2);
         System.out.println("Elemento recibido: " + elementoPorId);
     }
+
+    public void setClaseModelo(ClaseModelo claseModelo) {
+        this.claseModelo = claseModelo;
+    }
 }
