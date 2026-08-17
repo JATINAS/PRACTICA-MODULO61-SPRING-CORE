@@ -8,7 +8,7 @@ public class ClaseServicioPorConstructor {
     }
 
     public void ejecutarTarea() {
-        String elementoPorId = claseModelo.getElementoPorId(2);
-        System.out.println("Elemento recibido: " + elementoPorId);
+        String elementoPorId = claseModelo.getElementoPorId(3);
+        System.out.println("Elemento recibido por constructor: " + elementoPorId);
     }
 }
